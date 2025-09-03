@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\gatit\\OneDrive\\Escritorio\\UTA\\Quinto semestre\\Tecnologias y Desarrollo Web\\Proyecto1\\NorthWind\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD9762A-E57B-4592-871B-5DE9536163C0}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|c:\\users\\gatit\\onedrive\\escritorio\\uta\\quinto semestre\\tecnologias y desarrollo web\\proyecto1\\northwind\\northwind.sales.entities\\dtos\\createorder\\createorderdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD9762A-E57B-4592-871B-5DE9536163C0}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|solutionrelative:northwind.sales.entities\\dtos\\createorder\\createorderdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD9762A-E57B-4592-871B-5DE9536163C0}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|c:\\users\\gatit\\onedrive\\escritorio\\uta\\quinto semestre\\tecnologias y desarrollo web\\proyecto1\\northwind\\northwind.sales.entities\\northwind.sales.entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AFD9762A-E57B-4592-871B-5DE9536163C0}|NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj|solutionrelative:northwind.sales.entities\\northwind.sales.entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +18,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateOrderDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\gatit\\OneDrive\\Escritorio\\UTA\\Quinto semestre\\Tecnologias y Desarrollo Web\\Proyecto1\\NorthWind\\NorthWind.Sales.Entities\\Dtos\\CreateOrder\\CreateOrderDetailDto.cs",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Entities\\Dtos\\CreateOrder\\CreateOrderDetailDto.cs",
+              "ToolTip": "C:\\Users\\gatit\\OneDrive\\Escritorio\\UTA\\Quinto semestre\\Tecnologias y Desarrollo Web\\Proyecto1\\NorthWind\\NorthWind.Sales.Entities\\Dtos\\CreateOrder\\CreateOrderDetailDto.cs",
+              "RelativeToolTip": "NorthWind.Sales.Entities\\Dtos\\CreateOrder\\CreateOrderDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:30:01.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NorthWind.Sales.Entities",
+              "DocumentMoniker": "C:\\Users\\gatit\\OneDrive\\Escritorio\\UTA\\Quinto semestre\\Tecnologias y Desarrollo Web\\Proyecto1\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
+              "RelativeDocumentMoniker": "NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
+              "ToolTip": "C:\\Users\\gatit\\OneDrive\\Escritorio\\UTA\\Quinto semestre\\Tecnologias y Desarrollo Web\\Proyecto1\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
+              "RelativeToolTip": "NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T17:22:25.764Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             }
           ]
         }
