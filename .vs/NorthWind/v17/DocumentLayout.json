@@ -18,8 +18,16 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -28,7 +36,7 @@
               "RelativeDocumentMoniker": "NorthWind.Sales.Entities\\Dtos\\CreateOrder\\CreateOrderDetailDto.cs",
               "ToolTip": "C:\\Users\\gatit\\OneDrive\\Escritorio\\UTA\\Quinto semestre\\Tecnologias y Desarrollo Web\\Proyecto1\\NorthWind\\NorthWind.Sales.Entities\\Dtos\\CreateOrder\\CreateOrderDetailDto.cs",
               "RelativeToolTip": "NorthWind.Sales.Entities\\Dtos\\CreateOrder\\CreateOrderDetailDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-03T17:30:01.829Z",
               "EditorCaption": ""
@@ -36,23 +44,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "NorthWind.Sales.Entities",
+              "Title": "NorthWind.Sales.Entities.csproj",
               "DocumentMoniker": "C:\\Users\\gatit\\OneDrive\\Escritorio\\UTA\\Quinto semestre\\Tecnologias y Desarrollo Web\\Proyecto1\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
               "RelativeDocumentMoniker": "NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
               "ToolTip": "C:\\Users\\gatit\\OneDrive\\Escritorio\\UTA\\Quinto semestre\\Tecnologias y Desarrollo Web\\Proyecto1\\NorthWind\\NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
               "RelativeToolTip": "NorthWind.Sales.Entities\\NorthWind.Sales.Entities.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-03T17:22:25.764Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+              "WhenOpened": "2025-09-03T17:22:25.764Z"
             }
           ]
         }
